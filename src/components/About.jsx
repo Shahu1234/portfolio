@@ -8,12 +8,11 @@ export default function About() {
         <div className="about__photo" data-reveal>
           <CropFrame label="Fig. 02 — Off duty">
             <img
-              src="lakeside.webp"
+              src="About-me.jpg"
               width="900"
               height="1200"
               loading="lazy"
-              alt="Shahajadi in a pink dress and hijab, standing on a wooden lakeside walkway lined with trees."
-            />
+              alt="Shahajadi in a black belted long-sleeved dress and hijab smiling gently with her hands clasped in front of her against a blue robotics and tech event banner."        />
           </CropFrame>
         </div>
 
