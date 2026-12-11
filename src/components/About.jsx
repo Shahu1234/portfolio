@@ -12,7 +12,7 @@ export default function About() {
               width="900"
               height="1200"
               loading="lazy"
-              alt="Shahajadi in a black belted long-sleeved dress and hijab smiling gently with her hands clasped in front of her against a blue robotics and tech event banner."        />
+              alt="Shahajadi in a black belted long-sleeved dress and hijab, she is smiling gently with her hands clasped in front of her against a blue robotics and tech event banner."        />
           </CropFrame>
         </div>
 
